@@ -1,4 +1,4 @@
-# generated 2026-12-02T07:02:07+00:00
+# generated 2026-12-03T11:44:59+00:00
 postings: 11 (first seen in the last 4 days)
 pages: 1 (page-01.txt to page-01.txt)
 line format: firstSeen | company | title | location | startDate | url | description
