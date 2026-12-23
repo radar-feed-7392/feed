@@ -1,5 +1,5 @@
-# generated 2026-12-22T16:55:52+00:00
-postings: 29 (first seen in the last 4 days)
+# generated 2026-12-23T16:44:17+00:00
+postings: 28 (first seen in the last 4 days)
 pages: 1 (page-01.txt to page-01.txt)
 line format: firstSeen | company | title | location | startDate | url | description
-failed sites: BMO, BMO, TD, CIBC, CIBC, RBC, Ontario Teachers' Pension Plan, IMCO, OPTrust, PSP Investments, Barclays, Citi, Deutsche Bank, Morgan Stanley, Houlihan Lokey, Moelis, BlackRock, Blackstone, Fidelity, Brookfield, Apollo, Manulife, Marsh McLennan (Mercer, Oliver Wyman), PwC
+failed sites: BMO, BMO, TD, CIBC, CIBC, RBC, Ontario Teachers' Pension Plan, IMCO, OPTrust, PSP Investments, Barclays, Citi, Deutsche Bank, Morgan Stanley, Moelis, BlackRock, Blackstone, Fidelity, Brookfield, Apollo, Manulife, Marsh McLennan (Mercer, Oliver Wyman), PwC
